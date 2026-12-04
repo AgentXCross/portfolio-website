@@ -40,7 +40,7 @@ export default function GarminStrava() {
   return (
     <section id="garmin-strava" className="fade-in-section garmin-strava">
       <h2 className="garmin-strava-title">LIFETIME RUNNING/GYM STATS</h2>
-      <h3 className="garmin-strava-subtitle">Since Oct 2021, Last Updated Nov 2026</h3>
+      <h3 className="garmin-strava-subtitle">Since Oct 2021, Last Updated Dec 2026</h3>
 
       <div className="garmin-grid">
         {garminCards.map((card) => {
